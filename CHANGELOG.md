@@ -9,6 +9,11 @@ and [PEP 440](https://www.python.org/dev/peps/pep-0440/).
 
 
 
+## [Unreleased]
+
+### Fixed
+- the t-z curve of `API_sand_axial()` reaches full friction at a displacement of 2.54 mm (0.1 inch) instead of 25.4 mm. Settlements of piles in sand become smaller.
+
 ## [1.0.3] - 2026-05-25
 
 ### Fixed

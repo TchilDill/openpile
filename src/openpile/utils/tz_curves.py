@@ -352,7 +352,7 @@ def backbone_api_sand(
         output_length = 15
 
     # piecewise function
-    zlist = [0.0, 0.0254, 0.03, 0.032, 0.034, 0.036, 0.038, 0.04]
+    zlist = [0.0, 0.00254, 0.03, 0.032, 0.034, 0.036, 0.038, 0.04]
     tlist = [0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
 
     # determine z vector
